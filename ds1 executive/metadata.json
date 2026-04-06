@@ -1,0 +1,5 @@
+{
+  "name": "Executive Ledger - Invoice Classifier",
+  "description": "A professional invoice scanning and classification tool with OCR capabilities and Excel export.",
+  "requestFramePermissions": ["camera"]
+}
